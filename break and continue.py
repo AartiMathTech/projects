@@ -45,7 +45,7 @@ while attempt<3:
   attempt+=1
 else:
     print("To many trial.")
-
+#Print a patterns
 for i in range(1, 4):
     for j in range(1, 4):
       if j==2:
@@ -120,4 +120,5 @@ while True:
   elif n>20:
     print("stop")
     break
+
 
